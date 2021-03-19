@@ -1,3 +1,3 @@
-Welcome to the AndroidDataRecorder wiki!
+[Coding-Guidelines](https://github.com/jsx15/AndroidDataRecorder/wiki/Coding-Guidelines)
 
 
