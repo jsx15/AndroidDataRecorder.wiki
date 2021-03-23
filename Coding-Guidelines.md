@@ -10,7 +10,7 @@ Every docstring should contain a general description of the function, a descript
 
 ```
 /// <summary>
-/// Connect to a Android device over a Network
+/// Description
 /// </summary>
 /// <param name="param1"> Description </param>
 /// <param name="param2"> Description </param>
